@@ -1,0 +1,107 @@
+ Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte e cores principais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header.topo {
+    background: linear-gradient(135deg, #004080, #cc0000);
+    color: #fff;    
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+header .alerta {
+    font-size: 1.8rem;
+    color: #ffdd00;
+    margin-bottom: 15px;
+}
+
+header p {
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+/* Observação */
+.obs {
+    background: #ffefc1;
+    color: #444;
+    padding: 10px;
+    border-left: 5px solid #ffb703;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Seções de matrícula */
+.matricula {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.matricula:hover {
+    transform: scale(1.02);
+}
+
+.matricula h2 {
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background: #b60000;
+    color: white;
+    border-radius: 8px;
+}
+.btn-voltar-fixo {
+    position: fixed;       /* Fixa na tela */
+    top: 20px;             /* Distância do topo */
+    left: 20px;            /* Distância da esquerda */
+    padding: 10px 20px;
+    background-color: #1b4741; /* Azul */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    z-index: 1000;         /* Garante que fique acima dos outros elementos */
+    display: flex;         /* Para alinhar ícone e texto */
+    align-items: center;
+    gap: 8px;              /* Espaço entre ícone e texto */
+    transition: all 0.3s ease;
+}
+
+.btn-voltar-fixo .icon {
+    font-size: 1.2rem;     /* Ícone um pouco maior */
+}
+
+.btn-voltar-fixo:hover {
+    background-color: #cc0000; /* Vermelho no hover */
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}

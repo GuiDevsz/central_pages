@@ -1,0 +1,16 @@
+[
+  { "keywords": ["vestibular", "3120"], "link": "duvidasVestibular.html" },
+  { "keywords": ["vestibular ead"], "link": "vestibularEAD.html" },
+  { "keywords": ["vestibular semi presencial"], "link": "vestibularSemiPresencial.html" },
+  { "keywords": ["vestibular semiflex"], "link": "vestibularSemiflex.html" },
+  { "keywords": ["vestibular hibrido"], "link": "vestibularHibrido.html" },
+  { "keywords": ["vestibular online presencial"], "link": "vestibularOnlinePresencial.html" },
+
+  { "keywords": ["matricula", "matriculas", "3121", "3122", "3123", "3124"], "link": "duvidasMatriculas.html" },
+  { "keywords": ["matriculas online presencial"], "link": "matriculasOnlinePresencial.html" },
+  { "keywords": ["matriculas ead"], "link": "matriculasEAD.html" },
+  { "keywords": ["matriculas semipresencial"], "link": "matriculasSemiPresencial.html" },
+  { "keywords": ["matricula semiflex"], "link": "matriculasSemiflex.html" },
+  { "keywords": ["matricula hibrido"], "link": "matriculasHibrido.html" },
+
+  { "keywords": ["contato"], "link": "duvidasContatos.html" }]
